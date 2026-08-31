@@ -1,19 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="260dp"
+    android:layout_width="200dp"
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:background="#DD000000"
-    android:padding="12dp">
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Dragon City Bot"
-        android:textColor="#FFFFFF"
-        android:textStyle="bold"
-        android:textSize="13sp"
-        android:paddingBottom="6dp" />
+    android:padding="8dp">
 
     <!-- ================= PICKER BLOCK (idle: choose task + cycles) ================= -->
     <LinearLayout
@@ -32,27 +23,28 @@
             android:id="@+id/overlayInstructions"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
+            android:layout_marginTop="4dp"
             android:textColor="#CCCCCC"
-            android:textSize="11sp" />
+            android:textSize="10sp" />
 
         <EditText
             android:id="@+id/overlayEditCycles"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="6dp"
+            android:layout_marginTop="4dp"
             android:inputType="numberSigned"
-            android:hint="Cycles (-1 = infinite)"
+            android:hint="Cycles"
             android:textColor="#000000"
             android:background="#FFFFFF"
-            android:textSize="12sp" />
+            android:textSize="11sp" />
 
         <Button
             android:id="@+id/btnOverlayStart"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="32dp"
             android:layout_marginTop="6dp"
-            android:text="Start" />
+            android:text="Start"
+            android:textSize="11sp" />
     </LinearLayout>
 
     <!-- ================= RUNNING BLOCK (active: status + pause/stop) ================= -->
@@ -68,7 +60,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textColor="#FFFFFF"
-            android:textSize="12sp"
+            android:textSize="11sp"
             android:textStyle="bold" />
 
         <TextView
@@ -77,30 +69,30 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
             android:textColor="#FFFFFF"
-            android:textSize="11sp" />
+            android:textSize="10sp" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
-            android:layout_marginTop="8dp">
+            android:layout_marginTop="6dp">
 
             <Button
                 android:id="@+id/btnOverlayPause"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="32dp"
                 android:layout_weight="1"
                 android:layout_marginEnd="4dp"
-                android:textSize="12sp"
+                android:textSize="10sp"
                 android:text="Pause" />
 
             <Button
                 android:id="@+id/btnOverlayStop"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="32dp"
                 android:layout_weight="1"
-                android:textSize="12sp"
-                android:text="Stop" />
+                android:textSize="10sp"
+                android:text="Kill" />
         </LinearLayout>
     </LinearLayout>
 
