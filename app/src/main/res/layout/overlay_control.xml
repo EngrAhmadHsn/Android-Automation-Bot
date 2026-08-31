@@ -47,18 +47,22 @@
             <Button
                 android:id="@+id/btnOverlayStart"
                 android:layout_width="0dp"
-                android:layout_height="30dp"
+                android:layout_height="36dp"
                 android:layout_weight="1"
                 android:layout_marginEnd="4dp"
                 android:text="Start"
+                android:minHeight="36dp"
+                android:includeFontPadding="false"
                 android:textSize="10sp" />
 
             <Button
                 android:id="@+id/btnOverlayKill"
                 android:layout_width="0dp"
-                android:layout_height="30dp"
+                android:layout_height="36dp"
                 android:layout_weight="1"
                 android:text="Kill"
+                android:minHeight="36dp"
+                android:includeFontPadding="false"
                 android:textSize="10sp" />
         </LinearLayout>
     </LinearLayout>
@@ -96,18 +100,22 @@
             <Button
                 android:id="@+id/btnOverlayPause"
                 android:layout_width="0dp"
-                android:layout_height="30dp"
+                android:layout_height="36dp"
                 android:layout_weight="1"
                 android:layout_marginEnd="4dp"
                 android:textSize="10sp"
+                android:minHeight="36dp"
+                android:includeFontPadding="false"
                 android:text="Pause" />
 
             <Button
                 android:id="@+id/btnOverlayStop"
                 android:layout_width="0dp"
-                android:layout_height="30dp"
+                android:layout_height="36dp"
                 android:layout_weight="1"
                 android:textSize="10sp"
+                android:minHeight="36dp"
+                android:includeFontPadding="false"
                 android:text="Kill" />
         </LinearLayout>
     </LinearLayout>

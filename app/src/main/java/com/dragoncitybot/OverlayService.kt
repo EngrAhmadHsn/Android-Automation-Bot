@@ -74,8 +74,7 @@ class OverlayService : Service() {
 
         view.findViewById<Button>(R.id.btnOverlayStart).setOnClickListener { onStartTapped() }
         btnOverlayKill.setOnClickListener {
-            sendServiceAction(ScreenCaptureService.ACTION_STOP)
-            OverlayBus.postState(OverlayBus.RunState.IDLE)
+            stopSelf()
         }
         view.findViewById<Button>(R.id.btnOverlayStop).setOnClickListener {
             sendServiceAction(ScreenCaptureService.ACTION_STOP)
