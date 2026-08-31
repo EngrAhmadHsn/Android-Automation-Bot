@@ -16,6 +16,7 @@ class OverlayService : Service() {
 
     private var windowManager: WindowManager? = null
     private var rootView: View? = null
+    private var layoutParams: WindowManager.LayoutParams? = null
 
     private lateinit var pickerBlock: View
     private lateinit var runningBlock: View
@@ -93,25 +94,55 @@ class OverlayService : Service() {
         else
             @Suppress("DEPRECATION") WindowManager.LayoutParams.TYPE_PHONE
 
+        // FLAG_NOT_FOCUSABLE is the critical flag: without it, this window can take
+        // Android's window input focus, and the game (like most games) pauses its
+        // render/logic loop the instant it loses focus -- that's the "freeze."
+        // We still need real keyboard focus for the cycles EditText though, so that
+        // one flag is toggled on/off dynamically below rather than left on forever.
         val params = WindowManager.LayoutParams(
             WindowManager.LayoutParams.WRAP_CONTENT,
             WindowManager.LayoutParams.WRAP_CONTENT,
             overlayType,
-            WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL,
+            WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL or
+                WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE,
             PixelFormat.TRANSLUCENT
         )
         params.gravity = Gravity.TOP or Gravity.START
         params.x = 20
         params.y = 100
+        layoutParams = params
+
+        // Let the EditText take real window focus (so the keyboard actually appears)
+        // only while it's being edited, then hand focus straight back to the game.
+        editCycles.setOnFocusChangeListener { _, hasFocus ->
+            setWindowFocusable(hasFocus)
+        }
 
         windowManager?.addView(view, params)
         rootView = view
+    }
+
+    private fun setWindowFocusable(focusable: Boolean) {
+        val params = layoutParams ?: return
+        val view = rootView ?: return
+        params.flags = if (focusable) {
+            params.flags and WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE.inv()
+        } else {
+            params.flags or WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE
+        }
+        windowManager?.updateViewLayout(view, params)
     }
 
     private fun onStartTapped() {
         if (bots.isEmpty()) return
         val meta = bots[spinnerBot.selectedItemPosition]
         val cycles = editCycles.text.toString().trim().toIntOrNull() ?: meta.defaultCycles
+
+        // Drop keyboard focus and force the window back to non-focusable before we
+        // hand off -- otherwise a still-focused EditText can hold window focus
+        // straight into the run.
+        editCycles.clearFocus()
+        setWindowFocusable(false)
 
         val relay = Intent(this, PermissionRelayActivity::class.java).apply {
             putExtra("bot_name", meta.botName)
