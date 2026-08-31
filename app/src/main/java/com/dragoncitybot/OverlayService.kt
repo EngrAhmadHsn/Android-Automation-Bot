@@ -25,6 +25,7 @@ class OverlayService : Service() {
     private lateinit var txtOverlayTask: TextView
     private lateinit var txtOverlayStatus: TextView
     private lateinit var btnOverlayPause: Button
+    private lateinit var btnOverlayKill: Button
 
     private var bots: List<BotMeta> = emptyList()
 
@@ -54,6 +55,7 @@ class OverlayService : Service() {
         txtOverlayTask = view.findViewById(R.id.txtOverlayTask)
         txtOverlayStatus = view.findViewById(R.id.txtOverlayStatus)
         btnOverlayPause = view.findViewById(R.id.btnOverlayPause)
+        btnOverlayKill = view.findViewById(R.id.btnOverlayKill)
 
         bots = BotSequenceLoader.listBots(this)
         val adapter = ArrayAdapter(this, android.R.layout.simple_spinner_item, bots.map { it.displayName })
@@ -71,6 +73,10 @@ class OverlayService : Service() {
         }
 
         view.findViewById<Button>(R.id.btnOverlayStart).setOnClickListener { onStartTapped() }
+        btnOverlayKill.setOnClickListener {
+            sendServiceAction(ScreenCaptureService.ACTION_STOP)
+            OverlayBus.postState(OverlayBus.RunState.IDLE)
+        }
         view.findViewById<Button>(R.id.btnOverlayStop).setOnClickListener {
             sendServiceAction(ScreenCaptureService.ACTION_STOP)
             OverlayBus.postState(OverlayBus.RunState.IDLE)
