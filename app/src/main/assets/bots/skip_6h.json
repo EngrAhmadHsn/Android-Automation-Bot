@@ -1,0 +1,46 @@
+{
+  "display_name": "Skip 6h (Watch Ads)",
+  "instructions": "Open the Skip 6h ad panel before starting. Cycles = how many ads to watch this session.",
+  "mode": "poll_loop",
+  "max_cycles": 8,
+  "default_cycles": 1,
+  "poll_delay_ms": 500,
+  "counter_watcher": "Close Reward",
+  "watchers": [
+    {
+      "name": "Out of Ads",
+      "template": "out-of-ads.png",
+      "confidence": 0.8,
+      "click": false,
+      "stop": true
+    },
+    {
+      "name": "Close Reward",
+      "template": "close-reward.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 5000
+    },
+    {
+      "name": "Skip 6h Play Button",
+      "template": "skip-6h-play-button.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "Skip 6h",
+      "template": "skip-6h.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "Close Dialog",
+      "template": "close.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+--------- beginning of crash
+08-28 04:21:43.037  3297  3297 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 3297 (init), pid 3297 (init)
+08-28 04:21:43.236  3297  3297 F libc    : crash_dump helper failed to exec
+--------- beginning of main
+08-31 07:51:04.217 10609 10609 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.media.swcodec' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+08-31 07:51:04.316 10609 10609 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.conscrypt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+08-31 07:51:04.554 10609 10609 I Finsky  : [2] App states replicator found 15 unowned apps
+08-31 07:51:04.562 21387 12718 I CastDatabase: Saving the database
+08-31 07:51:04.592 21387 12718 I SQLiteCastStore: [CastNetworkInfo] saved: 0, skipped: 0, [CastDeviceInfo]: saved 0, skipped 0, [ProbedNetworks]: saved 0, skipped: 0, [ProbedSocketAddress]: saved 0, skipped: 0, [Network-Device pairs]: saved: 0
+08-31 07:51:04.644  1393  9517 D CompatibilityInfo: mCompatibilityFlags - 0
+08-31 07:51:04.644  1393  9517 D CompatibilityInfo: applicationDensity - 560
+08-31 07:51:04.644  1393  9517 D CompatibilityInfo: applicationScale - 1.0
+08-31 07:51:04.790 21387 21406 E AuthPII : [RequestTokenManager] getToken() -> BAD_AUTHENTICATION. App: com.android.vending, Service: oauth2:https://www.googleapis.com/auth/googleplay
+08-31 07:51:04.790 21387 21406 E AuthPII : bjla: Long live credential not available.
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at ahgn.a(:com.google.android.gms@263234013@26.32.34 (100400-968093310):1209)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at ahgu.b(:com.google.android.gms@263234013@26.32.34 (100400-968093310):26)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at ahgs.a(:com.google.android.gms@263234013@26.32.34 (100400-968093310):626)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at ahgr.b(:com.google.android.gms@263234013@26.32.34 (100400-968093310):134)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at aarv.d(:com.google.android.gms@263234013@26.32.34 (100400-968093310):794)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at ahae.getAuthToken(:com.google.android.gms@263234013@26.32.34 (100400-968093310):357)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.accounts.AbstractAccountAuthenticator$Transport.getAuthToken(AbstractAccountAuthenticator.java:246)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:282)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at crgh.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):12)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at cdwp.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):169)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.os.Binder.execTransactInternal(Binder.java:1021)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.os.Binder.execTransact(Binder.java:994)
+08-31 07:51:04.790 21387 21406 E AuthPII : Message is Long live credential not available.
+08-31 07:51:04.790 21387 21406 E AuthPII : bjla: Long live credential not available.
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at ahgn.a(:com.google.android.gms@263234013@26.32.34 (100400-968093310):1209)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at ahgu.b(:com.google.android.gms@263234013@26.32.34 (100400-968093310):26)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at ahgs.a(:com.google.android.gms@263234013@26.32.34 (100400-968093310):626)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at ahgr.b(:com.google.android.gms@263234013@26.32.34 (100400-968093310):134)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at aarv.d(:com.google.android.gms@263234013@26.32.34 (100400-968093310):794)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at ahae.getAuthToken(:com.google.android.gms@263234013@26.32.34 (100400-968093310):357)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.accounts.AbstractAccountAuthenticator$Transport.getAuthToken(AbstractAccountAuthenticator.java:246)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:282)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at crgh.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):12)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at cdwp.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):169)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.os.Binder.execTransactInternal(Binder.java:1021)
+08-31 07:51:04.790 21387 21406 E AuthPII : 	at android.os.Binder.execTransact(Binder.java:994)
+08-31 07:51:04.804  1393 14420 D CompatibilityInfo: mCompatibilityFlags - 0
+08-31 07:51:04.804  1393 14420 D CompatibilityInfo: applicationDensity - 560
+08-31 07:51:04.805  1393 14420 D CompatibilityInfo: applicationScale - 1.0
+08-31 07:51:04.820 21387 21406 I Auth    : (REDACTED) [GetToken] GetToken failed for app=%s with userRecoverable status: %s 
+08-31 07:51:04.824 21387 21406 W Auth    : [ChimeraGetToken] exception while trying to fetch auth tokens for app=com.google.android.gsf, scope=oauth2:https://www.googleapis.com/auth/googleplay [CONTEXT service_id=153 ]
+08-31 07:51:04.824 21387 21406 W Auth    : ahgm: GetToken failed with status code and recovery intent: BadAuthentication
+08-31 07:51:04.824 21387 21406 W Auth    : 	at ahgr.b(:com.google.android.gms@263234013@26.32.34 (100400-968093310):322)
+08-31 07:51:04.824 21387 21406 W Auth    : 	at aarv.d(:com.google.android.gms@263234013@26.32.34 (100400-968093310):794)
+08-31 07:51:04.824 21387 21406 W Auth    : 	at ahae.getAuthToken(:com.google.android.gms@263234013@26.32.34 (100400-968093310):357)
+08-31 07:51:04.824 21387 21406 W Auth    : 	at android.accounts.AbstractAccountAuthenticator$Transport.getAuthToken(AbstractAccountAuthenticator.java:246)
+08-31 07:51:04.824 21387 21406 W Auth    : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:282)
+08-31 07:51:04.824 21387 21406 W Auth    : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.824 21387 21406 W Auth    : 	at crgh.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):12)
+08-31 07:51:04.824 21387 21406 W Auth    : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.824 21387 21406 W Auth    : 	at cdwp.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):169)
+08-31 07:51:04.824 21387 21406 W Auth    : 	at android.os.Binder.execTransactInternal(Binder.java:1021)
+08-31 07:51:04.824 21387 21406 W Auth    : 	at android.os.Binder.execTransact(Binder.java:994)
+08-31 07:51:04.824 21387 21406 W Auth    : [GmsAccountAuthenticatorImpl] error status while fetching token:BadAuthentication [CONTEXT service_id=343 ]
+08-31 07:51:04.836 21387 21406 E AuthPII : [RequestTokenManager] getToken() -> BAD_AUTHENTICATION. App: com.android.vending, Service: oauth2:https://www.googleapis.com/auth/googleplay
+08-31 07:51:04.836 21387 21406 E AuthPII : bjla: Long live credential not available.
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at ahgn.a(:com.google.android.gms@263234013@26.32.34 (100400-968093310):1209)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at ahgu.b(:com.google.android.gms@263234013@26.32.34 (100400-968093310):26)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at ahgs.a(:com.google.android.gms@263234013@26.32.34 (100400-968093310):626)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at ahgr.b(:com.google.android.gms@263234013@26.32.34 (100400-968093310):134)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at aarv.d(:com.google.android.gms@263234013@26.32.34 (100400-968093310):794)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at ahae.getAuthToken(:com.google.android.gms@263234013@26.32.34 (100400-968093310):357)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at android.accounts.AbstractAccountAuthenticator$Transport.getAuthToken(AbstractAccountAuthenticator.java:246)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:282)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at crgh.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):12)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at cdwp.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):169)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at android.os.Binder.execTransactInternal(Binder.java:1021)
+08-31 07:51:04.836 21387 21406 E AuthPII : 	at android.os.Binder.execTransact(Binder.java:994)
+08-31 07:51:04.837 21387 21406 E AuthPII : Message is Long live credential not available.
+08-31 07:51:04.837 21387 21406 E AuthPII : bjla: Long live credential not available.
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at ahgn.a(:com.google.android.gms@263234013@26.32.34 (100400-968093310):1209)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at ahgu.b(:com.google.android.gms@263234013@26.32.34 (100400-968093310):26)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at ahgs.a(:com.google.android.gms@263234013@26.32.34 (100400-968093310):626)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at ahgr.b(:com.google.android.gms@263234013@26.32.34 (100400-968093310):134)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at aarv.d(:com.google.android.gms@263234013@26.32.34 (100400-968093310):794)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at ahae.getAuthToken(:com.google.android.gms@263234013@26.32.34 (100400-968093310):357)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at android.accounts.AbstractAccountAuthenticator$Transport.getAuthToken(AbstractAccountAuthenticator.java:246)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:282)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at crgh.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):12)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at cdwp.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):169)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at android.os.Binder.execTransactInternal(Binder.java:1021)
+08-31 07:51:04.837 21387 21406 E AuthPII : 	at android.os.Binder.execTransact(Binder.java:994)
+08-31 07:51:04.842  1393  9517 D CompatibilityInfo: mCompatibilityFlags - 0
+08-31 07:51:04.842  1393  9517 D CompatibilityInfo: applicationDensity - 560
+08-31 07:51:04.842  1393  9517 D CompatibilityInfo: applicationScale - 1.0
+08-31 07:51:04.850 21387 21406 I Auth    : (REDACTED) [GetToken] GetToken failed for app=%s with userRecoverable status: %s 
+08-31 07:51:04.851 21387 21406 W Auth    : [ChimeraGetToken] exception while trying to fetch auth tokens for app=com.google.android.gsf, scope=oauth2:https://www.googleapis.com/auth/googleplay [CONTEXT service_id=153 ]
+08-31 07:51:04.851 21387 21406 W Auth    : ahgm: GetToken failed with status code and recovery intent: BadAuthentication
+08-31 07:51:04.851 21387 21406 W Auth    : 	at ahgr.b(:com.google.android.gms@263234013@26.32.34 (100400-968093310):322)
+08-31 07:51:04.851 21387 21406 W Auth    : 	at aarv.d(:com.google.android.gms@263234013@26.32.34 (100400-968093310):794)
+08-31 07:51:04.851 21387 21406 W Auth    : 	at ahae.getAuthToken(:com.google.android.gms@263234013@26.32.34 (100400-968093310):357)
+08-31 07:51:04.851 21387 21406 W Auth    : 	at android.accounts.AbstractAccountAuthenticator$Transport.getAuthToken(AbstractAccountAuthenticator.java:246)
+08-31 07:51:04.851 21387 21406 W Auth    : 	at android.accounts.IAccountAuthenticator$Stub.onTransact(IAccountAuthenticator.java:282)
+08-31 07:51:04.851 21387 21406 W Auth    : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.851 21387 21406 W Auth    : 	at crgh.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):12)
+08-31 07:51:04.851 21387 21406 W Auth    : 	at android.os.Binder.transact(Binder.java:914)
+08-31 07:51:04.851 21387 21406 W Auth    : 	at cdwp.onTransact(:com.google.android.gms@263234013@26.32.34 (100400-968093310):169)
+08-31 07:51:04.851 21387 21406 W Auth    : 	at android.os.Binder.execTransactInternal(Binder.java:1021)
+08-31 07:51:04.851 21387 21406 W Auth    : 	at android.os.Binder.execTransact(Binder.java:994)
+08-31 07:51:04.851 21387 21406 W Auth    : [GmsAccountAuthenticatorImpl] error status while fetching token:BadAuthentication [CONTEXT service_id=343 ]
+08-31 07:51:04.855 10609 12779 I Finsky  : [4893] Completed 2 account content syncs with 0 successful.
+08-31 07:51:04.856 10609 10609 I Finsky  : [2] [ContentSync] Installation state replication failed, parameters=Id: 12-1, CT: 1788144621203, Constraints: [{ L: 40000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }].
+08-31 07:51:04.856 10609 10609 I Finsky  : [2] [ContentSync] Scheduling replication attempt 2.
+08-31 07:51:04.856 10609 10609 I Finsky  : [2] SCH: jobFinished: 12-1. TimeElapsed: 3468ms.
+08-31 07:51:04.856 10609 10609 I Finsky  : [2] WM::SCH: Logging work end for 12-1
+08-31 07:51:04.914 10609 12778 I Finsky  : [4892] SCH: Attempting to reschedule job: Id: 12-1, Constraints: [{ L: 60000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+08-31 07:51:04.922 10609 10773 I Finsky  : [390] SCH: Scheduling phonesky job Id: 1-1337, CT: 1788103693808, Constraints: [{ L: 43181969, D: 86381969, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+08-31 07:51:04.922 10609 10773 I Finsky  : [390] SCH: Scheduling phonesky job Id: 34-3941, CT: 1788103700997, Constraints: [{ L: 604800000, D: 2508265765, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+08-31 07:51:04.922 10609 10773 I Finsky  : [390] SCH: Scheduling phonesky job Id: 34-3948, CT: 1788103700999, Constraints: [{ L: 604800000, D: 2587449990, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+08-31 07:51:04.922 10609 10773 I Finsky  : [390] SCH: Scheduling phonesky job Id: 34-3951, CT: 1788103700999, Constraints: [{ L: 74647905, D: 1370647905, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+08-31 07:51:04.947 10609 10766 I Finsky  : [388] SCH: Scheduling 1 system job(s)
+08-31 07:51:04.947 10609 10766 I Finsky  : [388] SCH: Scheduling system job Id: 9717, L: 2210830, D: 45410830, C: false, I: false, N: 1
+08-31 07:51:04.954 10609 12777 I Finsky  : [4891] SCH: job service finished with id 9712.
+08-31 07:51:05.077 21387 21387 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+08-31 07:51:05.167   983 12790 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:05.169   983 12791 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:05.176   983 12792 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:05.182  3644  3644 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ads.service.START pkg=com.google.android.gms }
+08-31 07:51:05.184  8709  8709 E AppLovinSdk: [AppLovinSdk] Unknown ad format: REWARDED_INTER
+08-31 07:51:05.243  8709  9099 D [ChartboostMonetization]: j6.a(): Permission READ_PHONE_STATE not granted
+08-31 07:51:05.246  8709  9099 I Inneractive_info: token = CgUKAzEuMhKeAQqbAU1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgU09WMzkgQnVpbGQvNTIuMS5DLjAuMzYwOyB3dikgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgVmVyc2lvbi80LjAgQ2hyb21lLzE1MS4wLjc5MjIuMTk5IE1vYmlsZSBTYWZhcmkvNTM3LjM2GhUKEzIuMi4wLUFuZHJvaWQtOC40LjIiGwoZZXMuc29jaWFscG9pbnQuRHJhZ29uQ2l0eSoMCgpTb255IFNPVjM5MgkKBzI2LjEwLjQ6CQoHQW5kcm9pZEICCB1KBAoCMTBSBAoCZW5iAwiHBmoDCJsDcgwKCk1heF8xMy40LjCKAQQKAnBrkgEGCgRKYXp6mgEFCgM0MTCiAQQKAjAxqgEHCgVqYSxlbsABAMoBANIBANoBBgoEMS0tLeIBAwjYBPIBAPoBBgoEd2lmaYoCAJoCANACAdoCAggB4gICCAjqAgIIAPICAIIDAggAiAMBkgMCCACaAwIIAKIDAggAsgMmCiQ4YzIxMzFhYS1mZGQ3LTRlYjQtOTA3NC0wNDVkNmUwZDdmNjbCAwMI3wHiAwIIAPoDUAonZHluYW1pY19jbG9zZV9idG5fZGlzcGxheV8yMF9kcF9hbmRyb2lkEiVjbG9zZV9idG5fdmlzaWJsZV8yMGRwX2NsaWNrYWJsZV8yMGRw+gMUCglkdF9pX2ljb24SB2R0X2ljb276AxQKCGRzYV9jb21wEgh0YXBfdGV4dPoDSwonZHluYW1pY19jbG9zZV9idG5fZW5kY2FyZF8yMF9kcF9hbmRyb2lkEiBDbG9zZUJ0blZpc2libGUyMGRwQ2xpY2thYmxlMjBkcPoDQwofZHluYW1pY19jbG9zZV9idG5fZW5kY2FyZF8zMF9kcBIgQ2xvc2VCdG5WaXNpYmxlMzBkcENsaWNrYWJsZTMwZHD6A0UKIWR5bmFtaWNfY2xvc2VfYnRuX2VuZGNhcmRfYW5kcm9pZBIgQ2xvc2VCdG5WaXNpYmxlMjZkcENsaWNrYWJsZTI2ZHD6AyAKFWxvYWRfdGltZW91dHNfYW5kcm9pZBIHY29uZmlnRPoDNwoTZm1wX2VuZGNhcmRfYW5kcm9pZBIgRm1wRW5kY2FyZEVuYWJsZWRfdjEuMl9sb2NhbGl6ZWSCBACKBACSBACaBACiBAC6BADCBAIIAeIEAA==
+08-31 07:51:05.261  8709 12789 I AudioManager: In isSpeakerphoneOn(), calling application: es.socialpoint.DragonCity
+08-31 07:51:05.262  1393  2561 I AS.AudioDeviceBroker: In isSpeakerphoneOn(), mForcedUseForCommExt: 0
+08-31 07:51:05.267  8709  8800 D AdvertisingIdClient: AdvertisingIdClient already created.
+08-31 07:51:05.278  8709  8800 I AdvertisingIdClient: shouldSendLog -1
+08-31 07:51:05.278  8709  8800 I AdvertisingIdClient: GetInfoInternal elapse 10ms
+08-31 07:51:05.278  8709  8800 D AdvertisingIdClient: AdvertisingIdClient already created.
+08-31 07:51:05.288  8709  8800 I AdvertisingIdClient: shouldSendLog -1
+08-31 07:51:05.288  8709  8800 I AdvertisingIdClient: GetInfoInternal elapse 10ms
+08-31 07:51:05.291  8709 12796 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+08-31 07:51:05.293 21387 21387 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+08-31 07:51:05.296  1393  5034 D CompatibilityInfo: mCompatibilityFlags - 0
+08-31 07:51:05.296  1393  5034 D CompatibilityInfo: applicationDensity - 560
+08-31 07:51:05.296  1393  5034 D CompatibilityInfo: applicationScale - 1.0
+08-31 07:51:05.298  3644  3644 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ads.service.START pkg=com.google.android.gms }
+08-31 07:51:05.298  3644  3644 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ads.service.START pkg=com.google.android.gms }
+08-31 07:51:05.301  8709  9099 D UnityAds: com.unity3d.services.core.misc.Utilities.writeFile() (line:130) :: Wrote file: /data/user/0/es.socialpoint.DragonCity/files/UnityAdsStorage-public-data.json
+08-31 07:51:05.301  8709  9099 D UnityAds: com.unity3d.services.core.device.Storage.sendEvent() (line:85) :: Couldn't send storage event to WebApp
+08-31 07:51:05.328  8709  8709 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED, resolution=null, message=null, clientMethodKey=null}
+08-31 07:51:05.328  8709  8709 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED, resolution=null, message=null, clientMethodKey=null}
+08-31 07:51:05.369  3644  3644 I Ads     : Received log message: <Google:HTML> You are currently using version 260480999.252530000.1 of the SDK, which is out of date. Please consider updating your SDK to the most recent SDK version to get the latest features and bug fixes. The latest SDK can be installed from https://goo.gle/android-install-instructions. More information about the SDK deprecation schedule is available at https://developers.google.com/admob/android/deprecation.
+08-31 07:51:05.479   983 12799 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:05.513 10609 10736 I Finsky  : [380] WM::SCH: Logging work initialize for 12-1
+08-31 07:51:05.572  8709  8834 E memtrack: Couldn't load memtrack module
+08-31 07:51:05.572  8709  8834 W android.os.Debug: failed to get memory consumption info: -1
+08-31 07:51:05.584 10609 10758 I Finsky  : [385] SCH: Scheduling phonesky job Id: 12-1, CT: 1788144664914, Constraints: [{ L: 60000, D: 86400000, C: CHARGING_NONE, I: IDLE_NONE, N: NET_ANY, B: BATTERY_ANY }]
+08-31 07:51:05.590 10609 10766 I Finsky  : [388] SCH: Scheduling 1 system job(s)
+08-31 07:51:05.590 10609 10766 I Finsky  : [388] SCH: Scheduling system job Id: 9717, L: 59324, D: 45410187, C: false, I: false, N: 1
+08-31 07:51:05.805   983 12800 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:07.483   983 12801 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:07.497   983 12802 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:07.574 21387 21387 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+08-31 07:51:07.910   983 12803 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:08.330  8709  9099 I AudioManager: In isSpeakerphoneOn(), calling application: es.socialpoint.DragonCity
+08-31 07:51:08.331  1393  2561 I AS.AudioDeviceBroker: In isSpeakerphoneOn(), mForcedUseForCommExt: 0
+08-31 07:51:08.360  1366  1468 I ThermalEngine: ACTION: CPU - Setting CPU[4] to 7
+08-31 07:51:08.362  1366  1468 I ThermalEngine: ACTION: CPU - Setting CPU[7] to 0
+08-31 07:51:08.366  1366  1468 I ThermalEngine: ACTION: BACKLIGHT - Setting max LCD brightness to 200
+08-31 07:51:08.366  1366  1468 I ThermalEngine: Mitigation:BACKLIGHT:200
+08-31 07:51:08.367  1366  1468 I ThermalEngine: ACTION: NOTIFY - notify thermal status [CHARGEOFF_CLR]
+08-31 07:51:08.367  1366  1468 I ThermalEngine: Mitigation:NOTIFY:CHARGEOFF_CLR
+08-31 07:51:08.368  1134  1134 D illumination-service: 'thermal': Color 00c8c8c8, BrMode 0, OnMS 0, OffMS 0, Mode 0
+08-31 07:51:08.376  1176  1200 I libthermal_engine: handle_notification - Called
+08-31 07:51:08.376  1176  1200 I libthermal_engine: handle_notification - Dumping notification
+08-31 07:51:08.376  1176  1200 I libthermal_engine: Adding action: CHARGEOFF_CLR
+08-31 07:51:08.376  1176  1200 I libthermal_engine: handle_notification - Going to callback function
+08-31 07:51:08.387  1094 32697 D audio_hw_primary: adev_set_parameters: enter: wireless_charging=off
+08-31 07:51:08.387  1094 32697 D audio_hw_hfp: hfp_set_parameters: enter
+08-31 07:51:08.388  1094 32697 D audio_hw_hfp: hfp_set_parameters: enter
+08-31 07:51:08.388  1094 32697 D audio_hw_extn: audio_extn_fm_set_parameters: Enter
+08-31 07:51:08.388  1094 32697 D audio_hw_hfp: hfp_set_parameters: enter
+08-31 07:51:08.715  1393  1702 D CompatibilityInfo: mCompatibilityFlags - 0
+08-31 07:51:08.715  1393  1702 D CompatibilityInfo: applicationDensity - 560
+08-31 07:51:08.715  1393  1702 D CompatibilityInfo: applicationScale - 1.0
+08-31 07:51:08.722  1393 16241 D CompatibilityInfo: mCompatibilityFlags - 0
+08-31 07:51:08.723  1393 16241 D CompatibilityInfo: applicationDensity - 560
+08-31 07:51:08.723  1393 16241 D CompatibilityInfo: applicationScale - 1.0
+08-31 07:51:10.265   983 12806 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:10.267   983 12807 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:10.435   983 12808 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:10.448   983 12809 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:10.452  3644  3644 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ads.service.START pkg=com.google.android.gms }
+08-31 07:51:10.467  8709  8709 E AppLovinSdk: [AppLovinSdk] Unknown ad format: REWARDED_INTER
+08-31 07:51:10.519  8709  9099 D [ChartboostMonetization]: j6.a(): Permission READ_PHONE_STATE not granted
+08-31 07:51:10.522  8709  9099 I Inneractive_info: token = CgUKAzEuMhKeAQqbAU1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgU09WMzkgQnVpbGQvNTIuMS5DLjAuMzYwOyB3dikgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgVmVyc2lvbi80LjAgQ2hyb21lLzE1MS4wLjc5MjIuMTk5IE1vYmlsZSBTYWZhcmkvNTM3LjM2GhUKEzIuMi4wLUFuZHJvaWQtOC40LjIiGwoZZXMuc29jaWFscG9pbnQuRHJhZ29uQ2l0eSoMCgpTb255IFNPVjM5MgkKBzI2LjEwLjQ6CQoHQW5kcm9pZEICCB1KBAoCMTBSBAoCZW5iAwiHBmoDCJsDcgwKCk1heF8xMy40LjCKAQQKAnBrkgEGCgRKYXp6mgEFCgM0MTCiAQQKAjAxqgEHCgVqYSxlbsABAMoBANIBANoBBgoEMS0tLeIBAwjYBPIBAPoBBgoEd2lmaYoCAJoCANACAdoCAggB4gICCAjqAgIIAPICAIIDAggAiAMBkgMCCACaAwIIAKIDAggAsgMmCiQ4YzIxMzFhYS1mZGQ3LTRlYjQtOTA3NC0wNDVkNmUwZDdmNjbCAwMI5AHiAwIIAPoDUAonZHluYW1pY19jbG9zZV9idG5fZGlzcGxheV8yMF9kcF9hbmRyb2lkEiVjbG9zZV9idG5fdmlzaWJsZV8yMGRwX2NsaWNrYWJsZV8yMGRw+gMUCglkdF9pX2ljb24SB2R0X2ljb276AxQKCGRzYV9jb21wEgh0YXBfdGV4dPoDSwonZHluYW1pY19jbG9zZV9idG5fZW5kY2FyZF8yMF9kcF9hbmRyb2lkEiBDbG9zZUJ0blZpc2libGUyMGRwQ2xpY2thYmxlMjBkcPoDQwofZHluYW1pY19jbG9zZV9idG5fZW5kY2FyZF8zMF9kcBIgQ2xvc2VCdG5WaXNpYmxlMzBkcENsaWNrYWJsZTMwZHD6A0UKIWR5bmFtaWNfY2xvc2VfYnRuX2VuZGNhcmRfYW5kcm9pZBIgQ2xvc2VCdG5WaXNpYmxlMjZkcENsaWNrYWJsZTI2ZHD6AyAKFWxvYWRfdGltZW91dHNfYW5kcm9pZBIHY29uZmlnRPoDNwoTZm1wX2VuZGNhcmRfYW5kcm9pZBIgRm1wRW5kY2FyZEVuYWJsZWRfdjEuMl9sb2NhbGl6ZWSCBACKBACSBACaBACiBAC6BADCBAIIAeIEAA==
+08-31 07:51:10.543  8709 12769 I AudioManager: In isSpeakerphoneOn(), calling application: es.socialpoint.DragonCity
+08-31 07:51:10.543  1393  2561 I AS.AudioDeviceBroker: In isSpeakerphoneOn(), mForcedUseForCommExt: 0
+08-31 07:51:10.545  8709  8800 D AdvertisingIdClient: AdvertisingIdClient already created.
+08-31 07:51:10.561  8709  8800 I AdvertisingIdClient: shouldSendLog -1
+08-31 07:51:10.561  8709  8800 I AdvertisingIdClient: GetInfoInternal elapse 15ms
+08-31 07:51:10.561  8709  8800 D AdvertisingIdClient: AdvertisingIdClient already created.
+08-31 07:51:10.571 21387 21387 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+08-31 07:51:10.571  8709  8800 I AdvertisingIdClient: shouldSendLog -1
+08-31 07:51:10.571  8709  8800 I AdvertisingIdClient: GetInfoInternal elapse 10ms
+08-31 07:51:10.574  8709 12813 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+08-31 07:51:10.579  1393  5034 D CompatibilityInfo: mCompatibilityFlags - 0
+08-31 07:51:10.579  1393  5034 D CompatibilityInfo: applicationDensity - 560
+08-31 07:51:10.579  1393  5034 D CompatibilityInfo: applicationScale - 1.0
+08-31 07:51:10.581  3644  3644 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ads.service.START pkg=com.google.android.gms }
+08-31 07:51:10.581  3644  3644 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ads.service.START pkg=com.google.android.gms }
+08-31 07:51:10.581  8709  8709 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED, resolution=null, message=null, clientMethodKey=null}
+08-31 07:51:10.582  8709  8709 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED, resolution=null, message=null, clientMethodKey=null}
+08-31 07:51:10.582  8709  9099 D UnityAds: com.unity3d.services.core.misc.Utilities.writeFile() (line:130) :: Wrote file: /data/user/0/es.socialpoint.DragonCity/files/UnityAdsStorage-public-data.json
+08-31 07:51:10.582  8709  9099 D UnityAds: com.unity3d.services.core.device.Storage.sendEvent() (line:85) :: Couldn't send storage event to WebApp
+08-31 07:51:10.612  8709  8834 E memtrack: Couldn't load memtrack module
+08-31 07:51:10.612  8709  8834 W android.os.Debug: failed to get memory consumption info: -1
+08-31 07:51:10.779   983 12822 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:11.806   983  5978 I netd    : trafficSwapActiveStatsMap() <1.30ms>
+08-31 07:51:11.839   983  5978 I netd    : tetherGetStats() <18.12ms>
+08-31 07:51:11.918   983  5978 I netd    : bandwidthSetGlobalAlert(131072) <0.80ms>
+08-31 07:51:12.355 10609 10719 I Finsky  : [371] Stats for Executor: LightweightExecutor xvt@a69a1f4[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 254767]
+08-31 07:51:12.355 10609 10719 I Finsky  : [371] Stats for Executor: BlockingExecutor xvt@50a7d1d[Running, pool size = 1, active threads = 0, queued tasks = 0, completed tasks = 8498]
+08-31 07:51:12.355 10609 10719 I Finsky  : [371] Stats for Executor: bgExecutor xvt@9044b92[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 52312]
+08-31 07:51:12.562 10609 10719 I Finsky  : [371] Stats for Executor: GrpcBackgroundExecutor xvt@f89baea[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 2952]
+08-31 07:51:12.715   983 12824 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:12.735   983 12825 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:13.121   983 12826 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:13.625  8709  9099 I AudioManager: In isSpeakerphoneOn(), calling application: es.socialpoint.DragonCity
+08-31 07:51:13.625  1393 16241 I AS.AudioDeviceBroker: In isSpeakerphoneOn(), mForcedUseForCommExt: 0
+08-31 07:51:14.818   983 12827 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:14.823   983 12828 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:15.594 21387 21387 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+08-31 07:51:15.613  8709  8834 E memtrack: Couldn't load memtrack module
+08-31 07:51:15.613  8709  8834 W android.os.Debug: failed to get memory consumption info: -1
+08-31 07:51:15.681  3644  3644 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ads.service.START pkg=com.google.android.gms }
+08-31 07:51:15.710   983 12830 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:15.721   983 12837 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:15.744  8709  8709 E AppLovinSdk: [AppLovinSdk] Unknown ad format: REWARDED_INTER
+08-31 07:51:15.794  8709  9099 D [ChartboostMonetization]: j6.a(): Permission READ_PHONE_STATE not granted
+08-31 07:51:15.799  8709  9099 I Inneractive_info: token = CgUKAzEuMhKeAQqbAU1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMDsgU09WMzkgQnVpbGQvNTIuMS5DLjAuMzYwOyB3dikgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgVmVyc2lvbi80LjAgQ2hyb21lLzE1MS4wLjc5MjIuMTk5IE1vYmlsZSBTYWZhcmkvNTM3LjM2GhUKEzIuMi4wLUFuZHJvaWQtOC40LjIiGwoZZXMuc29jaWFscG9pbnQuRHJhZ29uQ2l0eSoMCgpTb255IFNPVjM5MgkKBzI2LjEwLjQ6CQoHQW5kcm9pZEICCB1KBAoCMTBSBAoCZW5iAwiHBmoDCJsDcgwKCk1heF8xMy40LjCKAQQKAnBrkgEGCgRKYXp6mgEFCgM0MTCiAQQKAjAxqgEHCgVqYSxlbsABAMoBANIBANoBBgoEMS0tLeIBAwjYBPIBAPoBBgoEd2lmaYoCAJoCANACAdoCAggB4gICCAjqAgIIAPICAIIDAggAiAMBkgMCCACaAwIIAKIDAggAsgMmCiQ4YzIxMzFhYS1mZGQ3LTRlYjQtOTA3NC0wNDVkNmUwZDdmNjbCAwMI6QHiAwIIAPoDUAonZHluYW1pY19jbG9zZV9idG5fZGlzcGxheV8yMF9kcF9hbmRyb2lkEiVjbG9zZV9idG5fdmlzaWJsZV8yMGRwX2NsaWNrYWJsZV8yMGRw+gMUCglkdF9pX2ljb24SB2R0X2ljb276AxQKCGRzYV9jb21wEgh0YXBfdGV4dPoDSwonZHluYW1pY19jbG9zZV9idG5fZW5kY2FyZF8yMF9kcF9hbmRyb2lkEiBDbG9zZUJ0blZpc2libGUyMGRwQ2xpY2thYmxlMjBkcPoDQwofZHluYW1pY19jbG9zZV9idG5fZW5kY2FyZF8zMF9kcBIgQ2xvc2VCdG5WaXNpYmxlMzBkcENsaWNrYWJsZTMwZHD6A0UKIWR5bmFtaWNfY2xvc2VfYnRuX2VuZGNhcmRfYW5kcm9pZBIgQ2xvc2VCdG5WaXNpYmxlMjZkcENsaWNrYWJsZTI2ZHD6AyAKFWxvYWRfdGltZW91dHNfYW5kcm9pZBIHY29uZmlnRPoDNwoTZm1wX2VuZGNhcmRfYW5kcm9pZBIgRm1wRW5kY2FyZEVuYWJsZWRfdjEuMl9sb2NhbGl6ZWSCBACKBACSBACaBACiBAC6BADCBAIIAeIEAA==
+08-31 07:51:15.815  8709 12769 I AudioManager: In isSpeakerphoneOn(), calling application: es.socialpoint.DragonCity
+08-31 07:51:15.815  1393  9517 I AS.AudioDeviceBroker: In isSpeakerphoneOn(), mForcedUseForCommExt: 0
+08-31 07:51:15.826  8709  8800 D AdvertisingIdClient: AdvertisingIdClient already created.
+08-31 07:51:15.836  8709  8800 I AdvertisingIdClient: shouldSendLog -1
+08-31 07:51:15.836  8709  8800 I AdvertisingIdClient: GetInfoInternal elapse 10ms
+08-31 07:51:15.836  8709  8800 D AdvertisingIdClient: AdvertisingIdClient already created.
+08-31 07:51:15.841  8709 12842 W ServiceBindIntentUtils: Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+08-31 07:51:15.842  8709  8800 I AdvertisingIdClient: shouldSendLog -1
+08-31 07:51:15.842  8709  8800 I AdvertisingIdClient: GetInfoInternal elapse 6ms
+08-31 07:51:15.845  1393  9517 D CompatibilityInfo: mCompatibilityFlags - 0
+08-31 07:51:15.845  1393  9517 D CompatibilityInfo: applicationDensity - 560
+08-31 07:51:15.845  1393  9517 D CompatibilityInfo: applicationScale - 1.0
+08-31 07:51:15.847  3644  3644 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ads.service.START pkg=com.google.android.gms }
+08-31 07:51:15.847  3644  3644 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ads.service.START pkg=com.google.android.gms }
+08-31 07:51:15.848 21387 21387 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action: cmp=com.google.android.gms/.chimera.PersistentApiService }
+08-31 07:51:15.856  8709  8709 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED, resolution=null, message=null, clientMethodKey=null}
+08-31 07:51:15.857  8709  8709 I AdvertisingIdClient: getting error as 17: API: ClientTelemetry.API is not available on this device. Connection failed with: ConnectionResult{statusCode=API_DISABLED, resolution=null, message=null, clientMethodKey=null}
+08-31 07:51:15.861  8709  9099 D UnityAds: com.unity3d.services.core.misc.Utilities.writeFile() (line:130) :: Wrote file: /data/user/0/es.socialpoint.DragonCity/files/UnityAdsStorage-public-data.json
+08-31 07:51:15.861  8709  9099 D UnityAds: com.unity3d.services.core.device.Storage.sendEvent() (line:85) :: Couldn't send storage event to WebApp
+08-31 07:51:15.896  3644  3644 I Ads     : Received log message: <Google:HTML> You are currently using version 260480999.252530000.1 of the SDK, which is out of date. Please consider updating your SDK to the most recent SDK version to get the latest features and bug fixes. The latest SDK can be installed from https://goo.gle/android-install-instructions. More information about the SDK deprecation schedule is available at https://developers.google.com/admob/android/deprecation.
+08-31 07:51:16.025   984   984 D Zygote  : Forked child process 12846
+--------- beginning of system
+08-31 07:51:16.029  1393  1703 I ActivityManager: Start proc 12846:com.qualcomm.qti.workloadclassifier/1000 for service {com.qualcomm.qti.workloadclassifier/com.qualcomm.qti.workloadclassifier.WLCService}
+08-31 07:51:16.077 12846 12846 E kloadclassifie: Not starting debugger since process cannot load the jdwp agent.
+08-31 07:51:16.112  1393 14420 D CompatibilityInfo: mCompatibilityFlags - 0
+08-31 07:51:16.112  1393 14420 D CompatibilityInfo: applicationDensity - 560
+08-31 07:51:16.112  1393 14420 D CompatibilityInfo: applicationScale - 1.0
+08-31 07:51:16.118  1393 14420 D CompatibilityInfo: mCompatibilityFlags - 0
+08-31 07:51:16.118  1393 14420 D CompatibilityInfo: applicationDensity - 560
+08-31 07:51:16.118  1393 14420 D CompatibilityInfo: applicationScale - 1.0
+08-31 07:51:16.141 12846 12846 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+08-31 07:51:16.142 12846 12846 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
+08-31 07:51:16.142 12846 12846 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+08-31 07:51:16.181 12846 12846 I Perf    : Connecting to perf service.
+08-31 07:51:16.206 12846 12874 E Perf    : Fail to get file list com.qualcomm.qti.workloadclassifier
+08-31 07:51:16.207 12846 12874 E Perf    : getFolderSize() : Exception_1 = java.lang.NullPointerException: Attempt to get length of null array
+08-31 07:51:16.207 12846 12874 E Perf    : Fail to get file list com.qualcomm.qti.workloadclassifier
+08-31 07:51:16.207 12846 12874 E Perf    : getFolderSize() : Exception_1 = java.lang.NullPointerException: Attempt to get length of null array
+08-31 07:51:16.247 12846 12846 I tflite  : Initialized TensorFlow Lite runtime.
+08-31 07:51:16.609   983 12876 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:16.745  3644 12798 I gle.android.gm: Explicit concurrent copying GC freed 189869(12MB) AllocSpace objects, 56(2768KB) LOS objects, 49% free, 17MB/34MB, paused 806us total 191.930ms
+08-31 07:51:16.755  3644  3662 W System  : A resource failed to call close. 
+08-31 07:51:16.757  3644  3662 I chatty  : uid=10245(com.google.android.gms) FinalizerDaemon identical 4 lines
+08-31 07:51:16.757  3644  3662 W System  : A resource failed to call close. 
+08-31 07:51:17.522   983 12877 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:17.966   983 12879 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:18.426   983 12878 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:18.873   983 12881 E ResolverController: No valid NAT64 prefix (133, <unspecified>/0)
+08-31 07:51:18.886  8709  9099 I AudioManager: In isSpeakerphoneOn(), calling application: es.socialpoint.DragonCity
+08-31 07:51:18.886  1393  9500 I AS.AudioDeviceBroker: In isSpeakerphoneOn(), mForcedUseForCommExt: 0

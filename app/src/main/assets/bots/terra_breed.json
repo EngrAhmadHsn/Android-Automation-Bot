@@ -1,0 +1,15 @@
+{
+  "display_name": "Unli Terra Breed",
+  "instructions": "Locate Breeding Mountain. Pinch-zoom all the way in on it so it fills as much of the screen as possible before starting — there's no dedicated zoom button on mobile, just pinch to your device's max zoom level.",
+  "max_cycles": 40,
+  "default_cycles": 5,
+  "steps": [
+    {"name": "Ultra Breeding Tree 2", "template": "ultra-breeding-tree.png", "confidence": 0.8, "click": true, "delay_after_ms": 400},
+    {"name": "Rebreed Button",        "template": "rebreed.png",             "confidence": 0.8, "click": true, "delay_after_ms": 1000},
+    {"name": "Breed Button",          "template": "breed.png",               "confidence": 0.8, "click": true, "delay_after_ms": 14000},
+    {"name": "Take Egg Button",       "template": "take-egg.png",            "confidence": 0.8, "click": true, "delay_after_ms": 16000},
+    {"name": "Terra Hatch Button",    "template": "terra-hatch.png",         "confidence": 0.8, "click": true, "delay_after_ms": 400},
+    {"name": "Sell Button",           "template": "sell.png",                "confidence": 0.8, "click": true, "delay_after_ms": 400},
+    {"name": "Green Sell Button",     "template": "sell-green.png",          "confidence": 0.8, "click": true, "delay_after_ms": 400, "required_to_advance": false}
+  ]
+}

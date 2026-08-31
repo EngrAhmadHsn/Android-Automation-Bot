@@ -1,0 +1,31 @@
+{
+  "display_name": "Food Farm",
+  "instructions": "Locate the Food Farm building. Pinch-zoom in close enough that individual food icons are easy to tap when they spawn — too zoomed out and the bot may click the wrong spot.",
+  "mode": "sequence",
+  "max_cycles": 40,
+  "default_cycles": 5,
+  "steps": [
+    {
+      "name": "Huge Food Farm",
+      "template": "huge-food-farm.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 500
+    },
+    {
+      "name": "Regrow All",
+      "template": "regrow-all.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 30000
+    },
+    {
+      "name": "Collect Food",
+      "template": "food.png",
+      "confidence": 0.8,
+      "click": true,
+      "repeat": 20,
+      "delay_after_ms": 250
+    }
+  ]
+}

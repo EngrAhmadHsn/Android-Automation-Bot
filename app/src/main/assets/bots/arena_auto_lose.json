@@ -1,0 +1,184 @@
+{
+  "display_name": "Arena Auto-Lose",
+  "instructions": "IMPORTANT: uses fixed screen-position taps scaled from a 1920x1080 reference layout, converted to fractions of your screen. If taps land on the wrong buttons, your device's team-selection screen layout differs enough that these fractions need re-deriving (screenshot your screen, measure the button centers, divide by your screen width/height). Open the arena team-selection screen before starting.",
+  "mode": "sequence",
+  "max_cycles": 40,
+  "default_cycles": 5,
+  "steps": [
+    {
+      "name": "Change Team",
+      "template": "change.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 660
+    },
+
+    {
+      "name": "Select Dragon Slot 1",
+      "tap_x_frac": 0.1182,
+      "tap_y_frac": 0.7472,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Open Sort Menu 1",
+      "tap_x_frac": 0.7313,
+      "tap_y_frac": 0.2417,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Order by Rarity Ascending 1",
+      "tap_x_frac": 0.6563,
+      "tap_y_frac": 0.6787,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Confirm Sort 1a",
+      "tap_x_frac": 0.7813,
+      "tap_y_frac": 0.8537,
+      "click": true,
+      "delay_after_ms": 300
+    },
+    {
+      "name": "Confirm Sort 1b",
+      "tap_x_frac": 0.7813,
+      "tap_y_frac": 0.8537,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Pick Weakest Dragon 1",
+      "tap_x_frac": 0.5219,
+      "tap_y_frac": 0.3806,
+      "click": true,
+      "delay_after_ms": 600
+    },
+
+    {
+      "name": "Select Dragon Slot 2",
+      "tap_x_frac": 0.4417,
+      "tap_y_frac": 0.7491,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Open Sort Menu 2",
+      "tap_x_frac": 0.7313,
+      "tap_y_frac": 0.2417,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Order by Rarity Ascending 2",
+      "tap_x_frac": 0.6563,
+      "tap_y_frac": 0.6787,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Confirm Sort 2a",
+      "tap_x_frac": 0.7813,
+      "tap_y_frac": 0.8537,
+      "click": true,
+      "delay_after_ms": 300
+    },
+    {
+      "name": "Confirm Sort 2b",
+      "tap_x_frac": 0.7813,
+      "tap_y_frac": 0.8537,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Pick Weakest Dragon 2",
+      "tap_x_frac": 0.5219,
+      "tap_y_frac": 0.3806,
+      "click": true,
+      "delay_after_ms": 600
+    },
+
+    {
+      "name": "Select Dragon Slot 3",
+      "tap_x_frac": 0.7578,
+      "tap_y_frac": 0.7481,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Open Sort Menu 3",
+      "tap_x_frac": 0.7313,
+      "tap_y_frac": 0.2417,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Order by Rarity Ascending 3",
+      "tap_x_frac": 0.6563,
+      "tap_y_frac": 0.6787,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Confirm Sort 3a",
+      "tap_x_frac": 0.7813,
+      "tap_y_frac": 0.8537,
+      "click": true,
+      "delay_after_ms": 300
+    },
+    {
+      "name": "Confirm Sort 3b",
+      "tap_x_frac": 0.7813,
+      "tap_y_frac": 0.8537,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Pick Weakest Dragon 3",
+      "tap_x_frac": 0.5219,
+      "tap_y_frac": 0.3806,
+      "click": true,
+      "delay_after_ms": 600
+    },
+
+    {
+      "name": "Close Team Screen",
+      "template": "close.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400,
+      "required_to_advance": false
+    },
+    {
+      "name": "Fight Button",
+      "tap_x_frac": 0.4984,
+      "tap_y_frac": 0.8435,
+      "click": true,
+      "delay_after_ms": 4000
+    },
+    {
+      "name": "Close Result",
+      "template": "close.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400,
+      "required_to_advance": false
+    },
+    {
+      "name": "Yes Confirm",
+      "template": "yes.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400,
+      "required_to_advance": false
+    },
+    {
+      "name": "Claim Button",
+      "tap_x_frac": 0.4995,
+      "tap_y_frac": 0.8907,
+      "click": true,
+      "delay_after_ms": 5000
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "display_name": "Terra Hatch",
+  "instructions": "Locate Divine Orbs Habitat 2 with eggs ready to hatch, visible on screen.",
+  "mode": "sequence",
+  "max_cycles": 40,
+  "default_cycles": 5,
+  "steps": [
+    {
+      "name": "Divine Orbs Habitat 2",
+      "template": "terra-habitat.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 1000
+    },
+    {
+      "name": "Get Egg",
+      "template": "get-egg.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Gold Confirm",
+      "template": "gold.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Terra Buy",
+      "template": "terra-buy.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 16000
+    },
+    {
+      "name": "Terra Hatch Button",
+      "template": "terra-hatch.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Place Dragon",
+      "template": "place.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 1000
+    },
+    {
+      "name": "Divine Orbs Habitat 2 (again)",
+      "template": "terra-habitat.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 1000
+    },
+    {
+      "name": "Terra Dragon",
+      "template": "terra-dragon-habitat.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Sell Button",
+      "template": "sell.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Green Sell Button",
+      "template": "sell-green.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400,
+      "required_to_advance": false
+    }
+  ]
+}

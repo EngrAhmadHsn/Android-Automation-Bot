@@ -1,0 +1,87 @@
+{
+  "display_name": "Watch DTV Ad",
+  "instructions": "SIMPLIFIED PORT: the original restricted its 'next ad in Xh' checks to a specific screen region to avoid false positives; this version searches the full screen instead. Open the DTV ad screen before starting.",
+  "mode": "poll_loop",
+  "max_cycles": 1,
+  "default_cycles": 1,
+  "poll_delay_ms": 500,
+  "watchers": [
+    {
+      "name": "Next in 5h",
+      "template": "next-in-5h.png",
+      "confidence": 0.8,
+      "click": false,
+      "stop": true
+    },
+    {
+      "name": "Next in 2h",
+      "template": "next-in-2h.png",
+      "confidence": 0.8,
+      "click": false,
+      "stop": true
+    },
+    {
+      "name": "Out of Ads",
+      "template": "out-of-ads.png",
+      "confidence": 0.8,
+      "click": false,
+      "stop": true
+    },
+    {
+      "name": "Close Reward",
+      "template": "close-reward.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 5000
+    },
+    {
+      "name": "Give Me Prizes",
+      "template": "give-me-prizes.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "Get Rewards",
+      "template": "get-rewards.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "Claim and Watch Next",
+      "template": "claim-and-watch-next.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "Tap to Open",
+      "template": "tap-to-open.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Claim Yellow",
+      "template": "claim-yellow.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "Claim Green",
+      "template": "claim-green.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "Close DTV Coin",
+      "template": "close-dtv-coin.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    }
+  ]
+}

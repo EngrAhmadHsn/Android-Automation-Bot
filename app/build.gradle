@@ -1,0 +1,66 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'com.chaquo.python'
+}
+
+android {
+    namespace 'com.dragoncitybot'
+    compileSdk 34
+    ndkVersion "25.2.9519653" // must match an NDK version you install with sdkmanager; check
+                               // https://chaquo.com/chaquopy/doc/current/android.html for the
+                               // range your Chaquopy plugin version supports
+
+    defaultConfig {
+        applicationId "com.dragoncitybot"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "0.1"
+
+        ndk {
+            // Chaquopy needs at least one ABI; add more if you test on other devices
+            abiFilters "arm64-v8a"
+        }
+
+        python {
+            pip {
+                install "numpy"
+                install "opencv-python-headless"
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+chaquopy {
+    defaultConfig {
+        // Chaquopy Community edition works for development; check https://chaquo.com/chaquopy/
+        // for current licensing terms before shipping this outside personal use.
+        buildPython "python"
+    }
+    sourceSets {
+        main {
+            srcDir "src/main/python"
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.13.1'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+}

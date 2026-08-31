@@ -1,0 +1,94 @@
+{
+  "display_name": "Dragon Rescue",
+  "instructions": "SIMPLIFIED PORT: the original desktop bot let you pick which numbered team slot to fight with (a 'choose backward N times' selector). That specific team-selection control is not implemented here \u2014 this bot taps whatever battle icon appears and fights with your currently-selected team instead. Open the Dragon Rescue screen before starting.",
+  "mode": "poll_loop",
+  "max_cycles": 1,
+  "default_cycles": 1,
+  "poll_delay_ms": 500,
+  "watchers": [
+    {
+      "name": "Rescue Over",
+      "template": "rescue-over.png",
+      "confidence": 0.8,
+      "click": false,
+      "stop": true
+    },
+    {
+      "name": "Take a Break",
+      "template": "disabled-choose-forward.png",
+      "confidence": 0.8,
+      "click": false,
+      "stop": true
+    },
+    {
+      "name": "Choose Forward",
+      "template": "choose-forward.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Claim",
+      "template": "claim.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 3000
+    },
+    {
+      "name": "Key",
+      "template": "key.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "OK",
+      "template": "ok.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "Start",
+      "template": "start.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "Claim End",
+      "template": "claim-end.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    },
+    {
+      "name": "Close Dragon View",
+      "template": "close-dragon.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Close Dialog",
+      "template": "close.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Tap to Open",
+      "template": "tap-to-open.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 400
+    },
+    {
+      "name": "Battle",
+      "template": "battle.png",
+      "confidence": 0.8,
+      "click": true,
+      "delay_after_ms": 800
+    }
+  ]
+}

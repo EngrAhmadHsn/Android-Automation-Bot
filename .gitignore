@@ -1,0 +1,57 @@
+# =========================================================================
+# Gradle and Build Outputs
+# =========================================================================
+.gradle/
+build/
+**/build/
+captures/
+output-metadata.json
+
+# Built application packages (Keep your repository light)
+*.apk
+*.ap_
+*.aab
+*.aar
+
+# Files for the ART/Dalvik VM and Java bytecode
+*.dex
+*.class
+
+# =========================================================================
+# IDE and Editor Files (Android Studio / IntelliJ / VS Code)
+# =========================================================================
+*.iml
+.idea/
+!.idea/runConfigurations/
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# =========================================================================
+# Local Environment & Hardware-Specific Configurations
+# =========================================================================
+# Contains local SDK path - absolute must-ignore for multi-machine setups
+local.properties
+
+# Crash dumps and log files
+*.log
+*.hprof
+
+# C++ / NDK Build artifacts
+.externalNativeBuild/
+.cxx/
+.cmake/
+
+# =========================================================================
+# Secrets, Keys, and Sensitive Data (NEVER COMMIT)
+# =========================================================================
+*.jks
+*.keystore
+*.p12
+
+# Google Services configuration (Uncomment if using dynamic flavors or env vars instead)
+# google-services.json
+
+# Optional: Uncomment if you store private API keys inside gradle.properties
+# gradle.properties

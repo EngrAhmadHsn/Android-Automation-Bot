@@ -1,0 +1,7 @@
+Copy the .png template images from your existing terra_breed_bot/ folder
+(ultra-breeding-tree.png, rebreed.png, breed.png, take-egg.png,
+terra-hatch.png, sell.png, sell-green.png) into this folder.
+
+Tip: re-capture them as crops of the MOBILE app's UI, not the desktop
+screenshots you already have -- button art, scale, and DPI differ between
+platforms, so the old desktop templates usually won't match reliably.
